@@ -6,7 +6,7 @@
 
 ---
 
-## 🎮 A Jogabilidade: Corrida, Leilão e "Coopetição"
+## 🎮 A Jogabilidade: Corrida, Leilão e Competição
 
 No **Cacildis**, não vence apenas quem acelera mais — vence quem sabe negociar, decorar passageiros, gerenciar gasolina e voltar inteiro para a garagem:
 
